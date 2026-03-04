@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Azúcar Morena Coffee Shop</title>
+<link rel="icon" type="image/png" href="img/logo.jpg">
+<link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header class="main-header">
+  <div class="logo-container">
+    <img src="img/logo.jpg" class="logo">
+    <div class="title-container">
+      <h1>Azúcar Morena</h1>
+      <p>Coffee Shop</p>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<!-- ⭐ MÁS VENDIDOS -->
+<section class="accordion open">
+<button class="accordion-header">⭐ Más Vendidos</button>
+<div class="accordion-content">
+  <div class="item" onclick="openDrink('Latte',69, true, true, true, false, ['Caliente', 'Frio'])"><span>Latte</span><span>$69</span></div>
+  <div class="item" onclick="openDrink('Capuccino',69, true, true, true, false, ['Caliente', 'Frio'])"><span>Capuccino</span><span>$69</span></div> 
+  <div class="item" onclick="openDrink('Especial Morena',83)"><span>Especial Morena</span><span>$83</span></div>
+  <div class="item" onclick="openDrink('3guerras',83)"><span>3guerras</span><span>$83</span></div> 
+  <div class="item" onclick="openDrink('Dolce Valentino',83, false, true, true, false)"><span>Dolce Valentino</span><span>$83</span></div> 
+  <div class="item" onclick="openDrink('Mercajito',83, false, false, true, false)"><span>Mercajito</span><span>$83</span></div> 
+  <div class="item" onclick="openDrink('Caramelatto',83)"><span>Caramelatto</span><span>$83</span></div> 
+  <div class="item" onclick="openFood('Chilaquiles 8/1',129)">
+      <div class="item-text">
+        <span class="item-name">Chilaquiles 8/1</span>
+        <span class="item-ingredients">Totopos, salsa del día, proteína a escoger: Pollo o Huevo, frijoles, crema, queso, cebolla, aguacate</span>
+      </div>
+      <span class="item-price">$129</span>
+    </div>
+
+  <div class="item" onclick="openFood('Chapata a la Tommy',96)">
+      <div class="item-text">
+        <span class="item-name">Chapata a la Tommy</span>
+        <span class="item-ingredients">Pan de masa madre, chorizo fresco, jamón de pavo, queso panela, lechuga, jitomate, cebolla, aguacate</span>
+      </div>
+      <span class="item-price">$96</span>
+    </div>
+  <div class="item" onclick="openFood('Enchiladas verdes',139)">
+      <div class="item-text">
+        <span class="item-name">Enchiladas verdes</span>
+        <span class="item-ingredients">Tortilla de maíz, pollo, salsa poblana cremosa, queso, aguacate</span>
+      </div>
+      <span class="item-price">$139</span>
+    </div>
+
+  <div class="item" onclick="openFood('Molletes',69)">
+      <div class="item-text">
+        <span class="item-name">Molletes</span>
+        <span class="item-ingredients">Pan de masa madre, frijoles, queso manchego gratinado, pico de gallo</span>
+      </div>
+      <span class="item-price">$69</span>
+    </div>
+</div>
+</section>
+
+<!-- ☕ BEBIDAS --> 
+<section class="accordion"> 
+  <button class="accordion-header">☕ Bebidas</button> 
+  <div class="accordion-content"> 
+    
+    <div class="item" onclick="openDrink('Americano',53, true, false, true, false, ['Caliente', 'Frio'])"><span>Americano</span><span>$53</span></div> 
+    <div class="item" onclick="openDrink('Espresso doble',39, false, false, false, false)"><span>Espresso doble</span><span>$39</span></div> 
+    <div class="item" onclick="openDrink('Capuccino',69, true, true, true, false, ['Caliente', 'Frio'])"><span>Capuccino</span><span>$69</span></div> 
+    <div class="item" onclick="openDrink('Macciato',39, false, false, false, false)"><span>Macciato</span><span>$39</span></div> 
+    <div class="item" onclick="openDrink('Latte',69, true, true, true, false, ['Caliente', 'Frio'])"><span>Latte</span><span>$69</span></div> 
+    <div class="item" onclick="openDrink('Cortado',46, false, false, false, false)"><span>Cortado</span><span>$46</span></div> 
+    <div class="item" onclick="openDrink('Chocolate',73)"><span>Chocolate</span><span>$73</span></div> 
+    <div class="item" onclick="openDrink('Especial Morena',83)"><span>Especial Morena</span><span>$83</span></div> 
+    <div class="item" onclick="openDrink('Matcha',83)"><span>Matcha</span><span>$83</span></div> 
+    <div class="item" onclick="openDrink('Taro',83)"><span>Taro</span><span>$83</span></div> 
+    <div class="item" onclick="openDrink('Chai',83)"><span>Chai</span><span>$83</span></div> 
+    <div class="item" onclick="openDrink('White Chocolate',83)"><span>White Chocolate</span><span>$83</span></div> 
+    <div class="item" onclick="openDrink('Caramelatto',83)"><span>Caramelatto</span><span>$83</span></div> 
+    <div class="item" onclick="openDrink('Té',56, true, false, true, false, ['Caliente', 'Frio'])"><span>Té</span><span>$56</span></div> 
+    <div class="item" onclick="openDrink('Tisana',59, true, false, true, false, ['Caliente', 'Frio'])"><span>Tisana</span><span>$59</span></div> 
+    <div class="item" onclick="openDrink('Latte Mazapán',83, true, true, true, false, ['Caliente', 'Frio'])"><span>Latte Mazapán</span><span>$83</span></div> 
+    <div class="item" onclick="openDrink('3guerras',83)"><span>3guerras</span><span>$83</span></div> 
+    <div class="item" onclick="openDrink('Frapuccino',71, false, true, true, false)"><span>Frapuccino</span><span>$71</span></div> 
+    <div class="item" onclick="openDrink('Mercajito',83, false, false, true, false)"><span>Mercajito</span><span>$83</span></div> 
+    <div class="item" onclick="openDrink('Limonada rosa',76, false, false, true, false)"><span>Limonada rosa</span><span>$76</span></div> 
+    <div class="item" onclick="openDrink('Smoothie frutos',83, false, false, true, false)"><span>Smoothie frutos</span><span>$83</span></div> 
+    <div class="item" onclick="openDrink('Mangonada',83, false, false, true, false)"><span>Mangonada</span><span>$83</span></div> 
+    <div class="item" onclick="openDrink('Affogatto',71, false, false, true, false)"><span>Affogatto</span><span>$71</span></div> 
+    <div class="item" onclick="openDrink('Dolce Valentino',83, false, true, true, false)"><span>Dolce Valentino</span><span>$83</span></div> 
+    <div class="item" onclick="openDrink('Frappe Mazapán',83, false, true, true, false)"><span>Frappe Mazapán</span><span>$83</span></div> 
+    <div class="item" onclick="openDrink('Frappe Oreo',83, false, true, true, false)"><span>Frappe Oreo</span><span>$83</span></div> 
+    <div class="item" onclick="openDrink('Frappe Nutella',83, false, true, true, false)"><span>Frappe Nutella</span><span>$83</span></div> 
+    <div class="item" onclick="openDrink('Frappe Cajeta',83, false, true, true, false)"><span>Frappe Cajeta</span><span>$83</span></div> 
+    <div class="item" onclick="openDrink('Frappe Gansito',83, false, true, true, false)"><span>Frappe Gansito</span><span>$83</span></div> 
+    <div class="item" onclick="openDrink('Soda Italiana',76, false, false, false, true, [], ['Mango', 'Fresa', 'Maracuya', 'Mora azul', 'Kiwi', 'Manzana verde'])"><span>Soda Italiana</span><span>$76</span></div> 
+  </div> 
+</section> 
+
+<!-- 🍰 BARRA DE POSTRES -->
+<section class="accordion">
+  <button class="accordion-header">🍰 Barra de Postres</button>
+  <div class="accordion-content">
+
+    <div class="item" onclick="openFood('Brownie',41)">
+      <div class="item-text">
+        <span class="item-name">Brownie</span>
+      </div>
+      <span class="item-price">$41</span>
+    </div>
+
+    <div class="item" onclick="openFood('Oreo Brownie',46)">
+      <div class="item-text">
+        <span class="item-name">Brownie Oreo</span>
+      </div>
+      <span class="item-price">$46</span>
+    </div>
+
+    <div class="item" onclick="openFood('Roles',56)">
+      <div class="item-text">
+        <span class="item-name">Rol</span>
+        <span class="item-ingredients">Chocolate, Chocolate Con Jamaica, Chocolate Con Naranja, Frutos Rojos Con Limón, Lavanda Con Blueberry, Romero, Canela</span>
+      </div>
+      <span class="item-price">$56</span>
+    </div>
+
+    <div class="item" onclick="openFood('Panqué Blueberry',41)">
+      <div class="item-text">
+        <span class="item-name">Panqué Blueberry</span>
+      </div>
+      <span class="item-price">$41</span>
+    </div>
+
+    <div class="item" onclick="openFood('Chocoflan',46)">
+      <div class="item-text">
+        <span class="item-name">Chocoflan</span>
+      </div>
+      <span class="item-price">$46</span>
+    </div>
+
+    <div class="item" onclick="openFood('Croll',46)">
+      <div class="item-text">
+        <span class="item-name">Croll</span>
+      </div>
+      <span class="item-price">$46</span>
+    </div>
+
+    <div class="item" onclick="openFood('Sconnes',46)">
+      <div class="item-text">
+        <span class="item-name">Sconnes</span>
+      </div>
+      <span class="item-price">$46</span>
+    </div>
+
+    <div class="item" onclick="openFood('Pay de queso',41)">
+      <div class="item-text">
+        <span class="item-name">Pay de queso</span>
+      </div>
+      <span class="item-price">$41</span>
+    </div>
+
+    <div class="item" onclick="openFood('Panqué Zanahoria',46)">
+      <div class="item-text">
+        <span class="item-name">Panqué Zanahoria</span>
+      </div>
+      <span class="item-price">$46</span>
+    </div>
+
+    <div class="item" onclick="openFood('Galleta Chocochips',39)">
+      <div class="item-text">
+        <span class="item-name">Galleta Chocochips</span>
+      </div>
+      <span class="item-price">$39</span>
+    </div>
+
+    <div class="item" onclick="openFood('Galleta Avena',39)">
+      <div class="item-text">
+        <span class="item-name">Galleta Avena</span>
+      </div>
+      <span class="item-price">$39</span>
+    </div>
+
+    <div class="item" onclick="openFood('Galletas Fudge',49)">
+      <div class="item-text">
+        <span class="item-name">Galletas Fudge</span>
+      </div>
+      <span class="item-price">$49</span>
+    </div>
+
+    <div class="item" onclick="openFood('Chocolatines',46)">
+      <div class="item-text">
+        <span class="item-name">Chocolatines</span>
+      </div>
+      <span class="item-price">$46</span>
+    </div>
+
+    <div class="item" onclick="openFood('Conchas',39)">
+      <div class="item-text">
+        <span class="item-name">Conchas</span>
+      </div>
+      <span class="item-price">$39</span>
+    </div>
+
+    <div class="item" onclick="openFood('Conchas rellenas',46)">
+      <div class="item-text">
+        <span class="item-name">Conchas rellenas</span>
+      </div>
+      <span class="item-price">$46</span>
+    </div>
+
+    <div class="item" onclick="openFood('Strudel de manzana',46)">
+      <div class="item-text">
+        <span class="item-name">Strudel de manzana</span>
+      </div>
+      <span class="item-price">$46</span>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ☕ Metodos de Extraxión --> 
+<section class="accordion"> 
+  <button class="accordion-header">☕ Metodos de Extracción</button> 
+  <div class="accordion-content"> 
+
+    <div class="item" onclick="openDrink('V60',66, false, false, false, false)"><span>V60</span><span>$66</span></div> 
+    <div class="item" onclick="openDrink('Chemex',66, false, false, false, false)"><span>Chemex</span><span>$66</span></div> 
+    <div class="item" onclick="openDrink('Coldbrew',66, false, false, false, false)"><span>Coldbrew</span><span>$66</span></div> 
+    <div class="item" onclick="openDrink('Prensa Francesa',66, false, false, false, false)"><span>Prensa Francesa</span><span>$66</span></div> 
+  </div> 
+</section> 
+
+<!-- 🥗 PA'L ANTOJITO (Menú 1) -->
+<section class="accordion">
+  <button class="accordion-header">🥗 Pa'l Antojito</button>
+  <div class="accordion-content">
+
+    <div class="item" onclick="openFood('Ensalada Morena',129)">
+      <div class="item-text">
+        <span class="item-name">Ensalada Morena</span>
+        <span class="item-ingredients">Lechuga, espinaca, pollo, zanahoria, calabaza, jitomate, pepino, manzana, pasta, crotones</span>
+      </div>
+      <span class="item-price">$129</span>
+    </div>
+
+    <div class="item" onclick="openFood('Chilaquiles 8/1',129)">
+      <div class="item-text">
+        <span class="item-name">Chilaquiles 8/1</span>
+        <span class="item-ingredients">Totopos, salsa del día, proteína a escoger: pollo o huevo, frijoles, crema, queso, cebolla, aguacate</span>
+      </div>
+      <span class="item-price">$129</span>
+    </div>
+
+    <div class="item" onclick="openFood('Tacos de nata',119)">
+      <div class="item-text">
+        <span class="item-name">Tacos de nata</span>
+        <span class="item-ingredients">Tortilla de maíz, queso fresco, salsa de nata, queso, cebolla, aguacate</span>
+      </div>
+      <span class="item-price">$119</span>
+    </div>
+
+    <div class="item" onclick="openFood('Enchiladas verdes',139)">
+      <div class="item-text">
+        <span class="item-name">Enchiladas verdes</span>
+        <span class="item-ingredients">Tortilla de maíz, pollo, salsa poblana cremosa, queso, aguacate</span>
+      </div>
+      <span class="item-price">$139</span>
+    </div>
+
+    <div class="item" onclick="openFood('Toast Especial',119)">
+      <div class="item-text">
+        <span class="item-name">Toast Especial</span>
+        <span class="item-ingredients">Pan de masa madre, aguacate, queso panela asado, proteína a escoger: pollo o huevo, ensalada</span>
+      </div>
+      <span class="item-price">$119</span>
+    </div>
+
+    <div class="item" onclick="openFood('French Toast & Bacon',119)">
+      <div class="item-text">
+        <span class="item-name">French Toast & Bacon</span>
+        <span class="item-ingredients">Pan francés dulce, frutos rojos, jarabe de maple, canela, tocino</span>
+      </div>
+      <span class="item-price">$119</span>
+    </div>
+
+    <div class="item" onclick="openFood('Sweet Waffles',109)">
+      <div class="item-text">
+        <span class="item-name">Sweet Waffles</span>
+        <span class="item-ingredients">Waffles, lechera, miel, fruta de temporada, duraznos</span>
+      </div>
+      <span class="item-price">$109</span>
+    </div>
+
+    <div class="item" onclick="openFood('Fitfat',119)">
+      <div class="item-text">
+        <span class="item-name">Fitfat</span>
+        <span class="item-ingredients">Toast con aguacate, tocino y huevo estrellado + toast dulce con queso crema bajo en grasa, fruta de temporada, granola, miel</span>
+      </div>
+      <span class="item-price">$119</span>
+    </div>
+
+  </div>
+</section>
+
+<!-- 🥪 PA'L ANTOJITO (Menú 2) -->
+<section class="accordion">
+  <button class="accordion-header">🥪 Pa'l Antojito</button>
+  <div class="accordion-content">
+
+    <div class="item" onclick="openFood('Sandwich Hula',96)">
+      <div class="item-text">
+        <span class="item-name">Sandwich Hula</span>
+        <span class="item-ingredients">Pan integral, aderezos de la casa, huevo estrellado, tocino, jamón de pavo, espinaca, aguacate</span>
+      </div>
+      <span class="item-price">$96</span>
+    </div>
+
+    <div class="item" onclick="openFood('Chapata a la Tommy',96)">
+      <div class="item-text">
+        <span class="item-name">Chapata a la Tommy</span>
+        <span class="item-ingredients">Pan de masa madre, chorizo fresco, jamón de pavo, queso panela, lechuga, jitomate, cebolla, aguacate</span>
+      </div>
+      <span class="item-price">$96</span>
+    </div>
+
+    <div class="item" onclick="openFood('Croissant',89)">
+      <div class="item-text">
+        <span class="item-name">Croissant</span>
+        <span class="item-ingredients">Croissant de hojaldre, aderezos de la casa, proteína a escoger: Jamon de pavo, peperoni o combinado, lechuga, espinaca, jitomate</span>
+      </div>
+      <span class="item-price">$89</span>
+    </div>
+
+    <div class="item" onclick="openFood('Chicken Wrap',79)">
+      <div class="item-text">
+        <span class="item-name">Chicken Wrap</span>
+        <span class="item-ingredients">Tortilla de wrap, aderezos de la casa, queso manchego, pechuga de pavo, ensalada</span>
+      </div>
+      <span class="item-price">$79</span>
+    </div>
+
+    <div class="item" onclick="openFood('Chapata',76)">
+      <div class="item-text">
+        <span class="item-name">Chapata</span>
+        <span class="item-ingredients">Pan de masa madre, aderezos de la casa, proteína a escoger: Jamon de pavo, peperoni o combinado, queso manchego, lechuga, espinaca, jitomate</span>
+      </div>
+      <span class="item-price">$76</span>
+    </div>
+
+    <div class="item" onclick="openFood('Sandwich clásico',79)">
+      <div class="item-text">
+        <span class="item-name">Sandwich clásico</span>
+        <span class="item-ingredients">Pan integral, aderezos de la casa, proteína a escoger: Jamon de pavo, peperoni o combinado, germen, espinaca, jitomate</span>
+      </div>
+      <span class="item-price">$79</span>
+    </div>
+
+    <div class="item" onclick="openFood('Pocket',66)">
+      <div class="item-text">
+        <span class="item-name">Pocket</span>
+        <span class="item-ingredients">Tortilla de wrap, aderezos de la casa, queso manchego, proteína a escoger: Jamon de pavo, peperoni o combinado, lechuga, jitomate, germen</span>
+      </div>
+      <span class="item-price">$66</span>
+    </div>
+
+    <div class="item" onclick="openFood('Molletes',69)">
+      <div class="item-text">
+        <span class="item-name">Molletes</span>
+        <span class="item-ingredients">Pan de masa madre, frijoles, queso manchego gratinado, pico de gallo</span>
+      </div>
+      <span class="item-price">$69</span>
+    </div>
+
+  </div>
+</section>
+
+<!-- 🍟 SNACKS -->
+<section class="accordion">
+  <button class="accordion-header">🍟 Snacks</button>
+  <div class="accordion-content">
+
+    <div class="item" onclick="openFood('Fruta Morena',36)">
+      <div class="item-text">
+        <span class="item-name">Fruta Morena</span>
+        <span class="item-ingredients">Fruta fresca de temporada</span>
+      </div>
+      <span class="item-price">$36</span>
+    </div>
+
+    <div class="item" onclick="openFood('Chips',46)">
+      <div class="item-text">
+        <span class="item-name">Chips</span>
+        <span class="item-ingredients">Papas fritas estilo clásico</span>
+      </div>
+      <span class="item-price">$46</span>
+    </div>
+
+    <div class="item" onclick="openDrink('Malangas',59, false, false, false, true, [], ['Naturales', 'Adobadas', 'Habanero'])">
+      <div class="item-text">
+        <span class="item-name">Malangas</span>
+        <span class="item-ingredients">Botana de malanga frita</span>
+      </div>
+      <span class="item-price">$59</span>
+    </div>
+
+    <div class="item" onclick="openFood('Papas a la francesa',66)">
+      <div class="item-text">
+        <span class="item-name">Papas a la francesa</span>
+        <span class="item-ingredients">Papas fritas tradicionales</span>
+      </div>
+      <span class="item-price">$66</span>
+    </div>
+
+    <div class="item" onclick="openFood('Papas gajo',76)">
+      <div class="item-text">
+        <span class="item-name">Papas gajo</span>
+        <span class="item-ingredients">Papas en gajos sazonados</span>
+      </div>
+      <span class="item-price">$76</span>
+    </div>
+
+    <div class="item" onclick="openDrink('Boneless',86, false, false, false, true, [], ['Buffalo','BBQ','De la Casa'])">
+      <div class="item-text">
+        <span class="item-name">Boneless</span>
+        <span class="item-ingredients">Trozo de pollo empanizado sin hueso</span>
+      </div>
+      <span class="item-price">$86</span>
+    </div>
+
+  </div>
+</section>
+
+</main>
+
+<!-- 🛒 BOTÓN CARRITO -->
+<div id="cart-btn" onclick="toggleCart()">
+🛒
+<span id="cart-count">0</span>
+</div>
+
+<!-- 🛒 MODAL CARRITO -->
+<div class="modal" id="cart-modal">
+<div class="modal-box">
+
+<h3>Tu pedido</h3>
+<div id="cart-items"></div>
+
+<div class="total">Total: $<span id="cart-total">0</span></div>
+
+<input type="text" id="customer-name" placeholder="Tu nombre">
+
+<select id="delivery">
+  <option value="">Tipo de entrega</option>
+  <option value="Recoger en local">Recoger en local</option>
+  <option value="Envío a domicilio">Envío a domicilio</option>
+</select>
+
+<input 
+  type="text" 
+  id="address" 
+  placeholder="Escribe tu dirección"
+  style="display: none;"
+>
+
+
+<select id="payment">
+<option value="">Forma de pago</option>
+<option value="Efectivo">Efectivo</option>
+<option value="Transferencia">Transferencia</option>
+</select>
+
+<button onclick="sendWhatsApp()">Enviar por WhatsApp</button>
+<button class="close" onclick="toggleCart()">Cerrar</button>
+
+</div>
+</div>
+
+<!-- ☕ MODAL BEBIDAS -->
+<div class="modal" id="drink-modal">
+<div class="modal-box">
+
+<h3 id="drink-title"></h3>
+
+<p>Temperatura</p>
+<div class="options" id="temp-options"></div>
+
+<p>Tipo de leche</p>
+<div class="options" id="milk-options"></div>
+
+<p>Tamaño</p>
+<div class="options" id="size-options"></div>
+
+<p>Sabor</p>
+<div class="options" id="flavor-options"></div>
+
+<button onclick="addDrink()">Agregar</button>
+<button class="close" onclick="closeDrink()">Cancelar</button>
+
+</div>
+</div>
+
+<!-- 🍽️ MODAL COMIDA -->
+<div class="modal" id="food-modal">
+<div class="modal-box">
+
+<h3 id="food-title"></h3>
+
+<textarea id="food-notes" placeholder="Ej: sin cebolla, sin ajo"></textarea>
+
+<button onclick="addFood()">Agregar</button>
+<button class="close" onclick="closeFood()">Cancelar</button>
+
+</div>
+</div>
+
+<div class="success" id="success">Pedido enviado</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
